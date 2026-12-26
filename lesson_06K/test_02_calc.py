@@ -29,3 +29,4 @@ def test_calc():
     assert result_is_correct, "Ожидалось 15, но расчет оказался неверным."
 
     driver.quit()
+
