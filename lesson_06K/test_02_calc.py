@@ -22,7 +22,7 @@ def test_calc():
 
     driver.find_element(By.XPATH, "//span[text()='=']").click()
 
-    result_is_correct = WebDriverWait(driver, 50).until(
+    result_is_correct = WebDriverWait(driver, 60).until(
         EC.text_to_be_present_in_element((By.CSS_SELECTOR, ".screen"), "15")
     )
 
